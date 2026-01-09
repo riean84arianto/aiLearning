@@ -1,0 +1,33 @@
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Envs
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Docker
+**/.dockerignore
+
+# VSCode
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Data/artifacts (optional local paths)
+postgres_data/
+minio_data/
+
+# Zip builds
+*.zip
